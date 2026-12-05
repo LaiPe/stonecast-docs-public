@@ -7,7 +7,7 @@ description: "Informations sur le traitement des données personnelles collecté
 
 # Politique de confidentialité
 
-La présente politique de confidentialité décrit la manière dont Léo Peyronnet (ci-après « Stonecast ») collecte, utilise et protège les données personnelles des visiteurs du site stonecast.app, conformément au Règlement Général sur la Protection des Données (RGPD — Règlement UE 2016/679) et à la loi Informatique et Libertés.
+La présente politique de confidentialité décrit la manière dont Léo Peyronnet (ci-après « Stonecast ») collecte, utilise et protège les données personnelles des visiteurs du site stonecast.app, conformément au Règlement Général sur la Protection des Données (RGPD, Règlement UE 2016/679) et à la loi Informatique et Libertés.
 
 ---
 
@@ -22,16 +22,16 @@ E-mail : contact@stonecast.app
 
 ## Données collectées et finalités
 
-### Formulaire de contact
+### Échanges par e-mail
 
-Lorsque vous remplissez le formulaire de contact présent sur le site, les données suivantes sont collectées :
+Lorsque vous écrivez à contact@stonecast.app, les données suivantes sont collectées :
 
-- Nom
 - Adresse e-mail
+- Nom, si vous l'indiquez
 - Contenu du message
 
 **Finalité :** traiter votre demande et vous apporter une réponse.
-**Base légale :** intérêt légitime (art. 6.1.f du RGPD) — répondre aux sollicitations entrantes.
+**Base légale :** intérêt légitime (art. 6.1.f du RGPD) : répondre aux sollicitations entrantes.
 **Durée de conservation :** 3 ans à compter de la dernière interaction.
 
 ### Logs serveur
@@ -40,15 +40,15 @@ L'hébergeur Netlify collecte automatiquement certaines données techniques à d
 
 **Finalité :** sécurité, détection d'abus, maintien du service.
 **Base légale :** intérêt légitime (art. 6.1.f du RGPD).
-**Durée de conservation :** selon la politique de Netlify — consultable sur [netlify.com/privacy](https://www.netlify.com/privacy/).
+**Durée de conservation :** selon la politique de Netlify, consultable sur [netlify.com/privacy](https://www.netlify.com/privacy/).
 
 ## Cookies
 
-Le site stonecast.app n'utilise actuellement aucun cookie tiers ni aucun outil de mesure d'audience. Seuls des cookies strictement nécessaires au fonctionnement technique du site sont susceptibles d'être déposés. Pour plus d'informations, consultez notre [politique de cookies](/fr/cookies).
+Le site stonecast.app ne dépose aucun cookie et n'utilise aucun outil de mesure d'audience. Il enregistre seulement, dans votre navigateur, la langue que vous choisissez. Pour plus d'informations, consultez notre [politique de cookies](/fr/cookies).
 
 ## Destinataires des données
 
-Les données collectées via le formulaire de contact sont accessibles uniquement à Léo Peyronnet. Elles ne sont ni vendues, ni louées, ni cédées à des tiers.
+Vos e-mails sont accessibles uniquement à Léo Peyronnet. Ils ne sont ni vendus, ni loués, ni cédés à des tiers. Ils sont hébergés par OVH SAS, en France, en qualité de sous-traitant.
 
 Les données de logs sont traitées par Netlify, Inc. en qualité de sous-traitant. Netlify est certifié conforme au cadre UE–États-Unis de protection des données (Data Privacy Framework).
 
@@ -79,4 +79,4 @@ Léo Peyronnet met en œuvre les mesures techniques et organisationnelles approp
 
 La présente politique de confidentialité peut être mise à jour à tout moment. La date de dernière mise à jour figure en bas de page. Nous vous invitons à la consulter régulièrement.
 
-*Mise à jour juin 2026*
+*Mise à jour décembre 2026*

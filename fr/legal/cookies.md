@@ -7,7 +7,7 @@ description: "Informations sur l'utilisation des cookies sur stonecast.app."
 
 # Politique de cookies
 
-La présente politique explique ce que sont les cookies, lesquels sont utilisés sur stonecast.app et comment vous pouvez les gérer.
+La présente politique explique ce que sont les cookies, ce que stonecast.app enregistre dans votre navigateur et comment vous pouvez le gérer.
 
 ---
 
@@ -17,32 +17,30 @@ Un cookie est un petit fichier texte déposé sur votre terminal (ordinateur, ta
 
 ## Cookies utilisés sur stonecast.app
 
-### Cookies strictement nécessaires
-
-Ces cookies sont indispensables au fonctionnement technique du site. Ils ne collectent aucune donnée personnelle à des fins marketing ou publicitaires et ne nécessitent pas votre consentement.
-
-| Nom | Finalité | Durée |
-|---|---|---|
-| Cookies de session Netlify | Maintien de la connexion et sécurité du service | Session |
-
-### Cookies tiers et mesure d'audience
-
-**Le site stonecast.app n'utilise actuellement aucun cookie tiers, aucun outil de mesure d'audience et aucune régie publicitaire.**
+**Le site stonecast.app ne dépose aucun cookie.** Il n'utilise aucun outil de mesure d'audience et aucune régie publicitaire.
 
 Aucun cookie Google Analytics, Meta Pixel, Hotjar ou équivalent n'est déposé sur votre terminal.
 
+### Langue choisie
+
+Quand vous changez de langue ou suivez un lien interne, le site enregistre la langue affichée dans le stockage local de votre navigateur. Cette information reste sur votre terminal et n'est transmise à personne.
+
+| Nom | Finalité | Durée |
+|---|---|---|
+| `gatsby-i18next-language` | Enregistrer la langue choisie | Jusqu'à ce que vous l'effaciez |
+
 ## Vos choix
 
-Dans la mesure où seuls des cookies strictement nécessaires sont utilisés, aucun bandeau de consentement n'est requis conformément aux lignes directrices de la CNIL.
+Le site ne dépose aucun cookie, et l'enregistrement de la langue choisie ne sert qu'à l'affichage du site. Aucun bandeau de consentement n'est donc requis, conformément aux lignes directrices de la CNIL.
 
-Vous pouvez néanmoins configurer votre navigateur pour refuser ou supprimer les cookies à tout moment :
+Vous pouvez néanmoins configurer votre navigateur pour refuser ou supprimer les cookies et les données des sites à tout moment :
 
 - **Chrome** : Paramètres → Confidentialité et sécurité → Cookies et autres données des sites
 - **Firefox** : Paramètres → Vie privée et sécurité → Cookies et données de sites
 - **Safari** : Préférences → Confidentialité → Gérer les données de sites web
 - **Edge** : Paramètres → Confidentialité, recherche et services → Cookies
 
-La désactivation des cookies strictement nécessaires peut affecter le bon fonctionnement du site.
+Le site fonctionne normalement si vous effacez ces données.
 
 ## Évolution de cette politique
 
@@ -54,4 +52,4 @@ Pour toute question relative aux cookies ou à la gestion de vos données person
 
 Consultez également notre [politique de confidentialité](/fr/privacy) pour plus d'informations sur le traitement de vos données.
 
-*Mise à jour juin 2026*
+*Mise à jour décembre 2026*
